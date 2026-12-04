@@ -1,0 +1,6 @@
+{
+  "name": "Administrasi SDN Saladang Interaktif",
+  "description": "Sistem Administrasi Sekolah Terpadu & Interaktif SD Negeri Saladang (NPSN 40202287): Data Siswa, PTK, Jadwal, Absensi, E-Rapor, Dana BOS/RKAS, Inventaris, Persuratan, dan Kalender Akademik yang saling terkoneksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
